@@ -1,0 +1,309 @@
+/* Reset sencillo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    background: #edafe5;
+    color: #ffffff;
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #f242c9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 6%;
+}
+
+.nav-logo {
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    transition: background 0.2s, color 0.2s;
+}
+
+.nav-links a:hover {
+    background: #f577bc;
+}
+
+.nav-links a.active {
+    background: #3e0158;
+    color: #ffffff;
+}
+
+/* SECCIONES GENERALES */
+.seccion {
+    padding: 3.5rem 8%;
+    background: #a94f7f;
+    margin-top: 1.5rem;
+}
+
+.seccion h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* HERO */
+.hero {
+    padding: 4rem 8% 3rem;
+    margin-top: 1.5rem;
+    background: #a94f7f;
+}
+
+.hero-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.hero-texto h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.hero-texto h1 span {
+    font-weight: 700;
+}
+
+.hero-texto p {
+    max-width: 450px;
+}
+
+.hero-foto img {
+    width: 260px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid #520259; /* borde verde como en la captura */
+}
+
+/* SOBRE MI */
+/* Fondo general */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    background: #f284d6;
+    color: #ffffff;
+}
+
+/* Fondo de las secciones (igual que en las demás páginas) */
+.seccion {
+    padding: 3.5rem 8%;
+    background: #a94f7f;
+    margin-top: 1.5rem;
+}
+
+/* Layout texto + imagen */
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+/* Texto */
+.sobre-texto {
+    line-height: 1.6;
+}
+
+/* Imagen bien ubicada y proporcionada */
+.sobre-imagen img {
+    max-width: 260px;      /* tamaño parecido al de la captura */
+    width: 100%;
+    display: block;
+    margin-left: auto;     /* la empuja a la derecha */
+    border-radius: 18px;
+}
+
+
+/* CONOCIMIENTOS */
+.conocimientos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.icono {
+    width: 80px;
+    height: 80px;
+    border-radius: 18px;
+    background: #e74781;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+
+/* PROYECTOS */
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.card-proyecto {
+    background: #c9bdaa;
+    border-radius: 18px;
+    border: 2px solid #000000;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img img {
+    width: 100%;
+    display: block;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1rem 1.2rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.card-body h3 {
+    font-size: 1.1rem;
+}
+
+.card-body p {
+    font-size: 0.9rem;
+}
+
+.card-footer {
+    margin-top: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* CONTACTO */
+.seccion-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 2rem;
+}
+
+.card-contacto {
+    background: #7d4368;
+    padding: 2rem 2.5rem;
+    border-radius: 25px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.card-contacto h2 {
+    margin-bottom: 1.5rem;
+}
+
+.card-contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.card-contacto label {
+    font-size: 0.9rem;
+}
+
+.card-contacto input,
+.card-contacto textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 3px;
+    border: none;
+    font-size: 0.9rem;
+}
+
+.card-contacto button {
+    margin-top: 0.8rem;
+    align-self: center;
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    border: none;
+    background: #fc89e5;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.contacto-datos {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-texto p {
+        margin: 0 auto;
+    }
+
+    .sobre-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.6rem;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 1rem;
+    }
+}
+.msg {
+    margin-top: 10px;
+    font-weight: 600;
+    text-align: center;
+}
+@media (max-width: 900px) {
+    .sobre-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .sobre-imagen img {
+        margin: 0 auto;
+    }
+}
+
